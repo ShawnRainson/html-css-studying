@@ -1,23 +1,19 @@
-h1 {
-    color: red;
+body {
+    color: darkblue;
 }
 
-.description {
-    color: blue;
+.skills {
+    color: green;
 }
 
-#footer {
-    color: yellow;
-}
-
-article p {
+p {
     color: gray;
 }
 
-h2, ul {
-    color: orange;
+#profile-name {
+    color: red;
 }
 
-* {
-    background-color: white;
+article p {
+    color: orange;
 }
