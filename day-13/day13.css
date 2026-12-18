@@ -1,0 +1,19 @@
+body {
+    background-color: lightgray;
+}
+
+.card {
+    background-color: white;
+    width: 80%;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 2rem;
+}
+
+p {
+    color: gray;
+    font-size: 1rem;
+}
+

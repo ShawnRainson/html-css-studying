@@ -1,19 +1,24 @@
 body {
-    color: darkblue;
-}
-
-.skills {
-    color: green;
-}
-
-p {
-    color: gray;
+    background-color: #f0f0f0;
+    width: 80%;
 }
 
 #profile-name {
-    color: red;
+    color: #003366;
 }
 
-article p {
-    color: orange;
+.skills {
+    background-color: rgba(0, 0, 255, 0.5);
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+p {
+    font-size: 1em;
 }
